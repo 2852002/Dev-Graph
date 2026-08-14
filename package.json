@@ -1,0 +1,32 @@
+{
+  "name": "supplylens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SupplyLens — an open-source software supply-chain risk explorer backed by CognoDB (a graph database).",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "db:seed": "tsx scripts/seed.ts",
+    "db:clear": "tsx scripts/clear.ts",
+    "db:reset": "npm run db:clear && npm run db:seed"
+  },
+  "dependencies": {
+    "neo4j-driver": "^6.2.0",
+    "next": "^16.3.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.16",
+    "@types/react-dom": "^19.2.4",
+    "dotenv": "^16.4.5",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
