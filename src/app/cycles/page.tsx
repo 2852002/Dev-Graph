@@ -38,14 +38,14 @@ export default async function CyclesPage() {
               <div className="flex flex-wrap items-center gap-2 font-mono text-sm">
                 {cycle.packages.map((name, idx) => (
                   <span key={idx} className="flex items-center gap-2">
-                    <Link href={`/package/${encodeURIComponent(name)}`} className="text-orange-200 hover:underline">
+                    <Link href={`/package/${encodeURIComponent(name)}`} className="text-orange-700 hover:underline">
                       {name}
                     </Link>
-                    {idx < cycle.packages.length - 1 && <span className="text-orange-400/50">→</span>}
+                    {idx < cycle.packages.length - 1 && <span className="text-orange-500/60">→</span>}
                   </span>
                 ))}
-                <span className="text-orange-400/50">→</span>
-                <span className="text-orange-200/60">{cycle.packages[0]}</span>
+                <span className="text-orange-500/60">→</span>
+                <span className="text-orange-700/60">{cycle.packages[0]}</span>
               </div>
             </div>
           ))}

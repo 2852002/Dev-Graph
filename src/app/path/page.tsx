@@ -37,7 +37,7 @@ export default function PathFinderPage() {
         <p className="max-w-2xl text-sm leading-relaxed text-[var(--color-text-muted)]">
           Pick two packages to see the shortest chain of dependencies connecting them — useful for
           answering &quot;why on earth is this in my install?&quot;. Under the hood this is a single{" "}
-          <code className="rounded bg-white/5 px-1 py-0.5 font-mono text-xs">shortestPath()</code> Cypher call.
+          <code className="rounded bg-slate-900/5 px-1 py-0.5 font-mono text-xs">shortestPath()</code> Cypher call.
         </p>
       </div>
 
@@ -74,7 +74,7 @@ export default function PathFinderPage() {
               <div key={i} className="flex items-center gap-2">
                 <Link
                   href={`/package/${encodeURIComponent(node.name)}`}
-                  className="rounded-lg border border-teal-400/30 bg-teal-400/5 px-3 py-1.5 font-mono text-sm text-teal-200 hover:bg-teal-400/10"
+                  className="rounded-lg border border-teal-400/30 bg-teal-400/5 px-3 py-1.5 font-mono text-sm text-teal-700 hover:bg-teal-400/10"
                 >
                   {node.name}
                 </Link>

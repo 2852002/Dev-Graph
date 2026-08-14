@@ -30,15 +30,15 @@ export default async function DashboardPage() {
           SupplyLens models a package ecosystem as a graph: packages, the maintainers behind them,
           the dependencies between them, and the vulnerabilities that ride along. Search a package
           below, or jump straight to{" "}
-          <Link href="/risk" className="text-teal-300 hover:underline">
+          <Link href="/risk" className="text-teal-700 hover:underline">
             maintainer risk
           </Link>
           ,{" "}
-          <Link href="/path" className="text-teal-300 hover:underline">
+          <Link href="/path" className="text-teal-700 hover:underline">
             path finding
           </Link>{" "}
           or{" "}
-          <Link href="/cycles" className="text-teal-300 hover:underline">
+          <Link href="/cycles" className="text-teal-700 hover:underline">
             circular dependencies
           </Link>
           .

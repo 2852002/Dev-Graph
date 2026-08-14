@@ -73,7 +73,7 @@ export function PackageAutocomplete({
                   setInput(name);
                   setOpen(false);
                 }}
-                className="block w-full px-3.5 py-2 text-left font-mono text-sm text-[var(--color-text-muted)] hover:bg-white/5 hover:text-[var(--color-text)]"
+                className="block w-full px-3.5 py-2 text-left font-mono text-sm text-[var(--color-text-muted)] hover:bg-slate-900/5 hover:text-[var(--color-text)]"
               >
                 {name}
               </button>

@@ -1,5 +1,5 @@
 export function Skeleton({ className = "" }: { className?: string }) {
-  return <div className={`animate-pulse-soft rounded-md bg-white/5 ${className}`} />;
+  return <div className={`animate-pulse-soft rounded-md bg-slate-200 ${className}`} />;
 }
 
 export function EmptyState({
@@ -24,16 +24,16 @@ export function ErrorPanel({ message }: { message?: string }) {
   return (
     <div className="rounded-xl border border-red-400/25 bg-red-400/5 px-6 py-8">
       <div className="flex items-start gap-3">
-        <span className="mt-0.5 text-lg text-red-300">⚠</span>
+        <span className="mt-0.5 text-lg text-red-600">⚠</span>
         <div className="space-y-2">
-          <p className="text-sm font-semibold text-red-200">Can&apos;t reach the database</p>
-          <p className="text-sm text-red-200/80">
+          <p className="text-sm font-semibold text-red-800">Can&apos;t reach the database</p>
+          <p className="text-sm text-red-700">
             {message ?? "The CognoDB instance did not respond."}
           </p>
-          <p className="text-sm text-red-200/60">
-            Check that <code className="rounded bg-black/30 px-1 py-0.5 font-mono">NEO4J_URI</code>,{" "}
-            <code className="rounded bg-black/30 px-1 py-0.5 font-mono">NEO4J_USERNAME</code> and{" "}
-            <code className="rounded bg-black/30 px-1 py-0.5 font-mono">NEO4J_PASSWORD</code> are set
+          <p className="text-sm text-red-700/70">
+            Check that <code className="rounded bg-black/5 px-1 py-0.5 font-mono">NEO4J_URI</code>,{" "}
+            <code className="rounded bg-black/5 px-1 py-0.5 font-mono">NEO4J_USERNAME</code> and{" "}
+            <code className="rounded bg-black/5 px-1 py-0.5 font-mono">NEO4J_PASSWORD</code> are set
             correctly and that the instance is running, then reload this page.
           </p>
         </div>

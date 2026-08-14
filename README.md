@@ -116,10 +116,9 @@ The seed data (`scripts/data/generate.ts`) generates ~200 packages with a power-
 git clone <this-repo-url>
 cd dev-graph
 npm install
-cp .env.example .env.local
 ```
 
-Edit `.env.local`:
+Create `.env.local` in the project root with:
 
 ```bash
 NEO4J_URI=bolt+s://<your-instance-id>.databases.cognodb.cloud
@@ -264,7 +263,7 @@ Server Components (`page.tsx`, `cycles/page.tsx`) call `lib/queries.ts` directly
 
 ## Engineering notes
 
-- **Secrets**: `NEO4J_URI` / `NEO4J_USERNAME` / `NEO4J_PASSWORD` are read from environment variables only (`.env.local`, git-ignored). `.env.example` is a placeholder template, safe to commit.
+- **Secrets**: `NEO4J_URI` / `NEO4J_USERNAME` / `NEO4J_PASSWORD` are read from environment variables only (`.env.local`, git-ignored). See [Setup](#setup) for the variables to set.
 - **Parameterised everywhere**: every `session.run()` call in the codebase passes a `$param` object; there is no string-built Cypher.
 - **Error handling**: a missing/wrong config throws `DatabaseConfigError`; a connectivity failure throws `DatabaseUnavailableError`. Both are caught centrally (`api-helpers.ts` for routes, inline `try/catch` for server components) and rendered as a readable panel, never a raw exception.
 - **Session concurrency**: a `neo4j-driver` `Session` can only have one auto-commit query in flight at a time — queries that need several lookups (e.g. a package's maintainers, dependencies, dependents and vulnerabilities) run them sequentially on one session rather than firing them via `Promise.all`, which the driver rejects with "session has ongoing work."

@@ -101,7 +101,7 @@ export function PackageDetailView({ name }: { name: string }) {
             </div>
           )}
           {pkg.maintainers.length === 1 && (
-            <p className="mt-2 text-xs text-orange-300">
+            <p className="mt-2 text-xs text-orange-600">
               ⚠ Solely maintained by one person.{" "}
               <Link href="/risk" className="underline">
                 See maintainer risk
@@ -145,7 +145,7 @@ function Info({ label, value, warn }: { label: string; value: string; warn?: boo
   return (
     <div>
       <dt className="text-xs text-[var(--color-text-faint)]">{label}</dt>
-      <dd className={`mt-0.5 font-medium ${warn ? "text-orange-300" : "text-[var(--color-text)]"}`}>{value}</dd>
+      <dd className={`mt-0.5 font-medium ${warn ? "text-orange-600" : "text-[var(--color-text)]"}`}>{value}</dd>
     </div>
   );
 }
@@ -161,7 +161,7 @@ function EdgeList({
   return (
     <div className="overflow-hidden rounded-xl border border-[var(--color-border)]">
       <table className="w-full text-sm">
-        <thead className="bg-white/[0.03] text-xs uppercase tracking-wide text-[var(--color-text-faint)]">
+        <thead className="bg-slate-900/[0.03] text-xs uppercase tracking-wide text-[var(--color-text-faint)]">
           <tr>
             <th className="px-4 py-2.5 text-left font-medium">Package</th>
             <th className="px-4 py-2.5 text-left font-medium">Version range</th>
@@ -170,9 +170,9 @@ function EdgeList({
         </thead>
         <tbody className="divide-y divide-[var(--color-border-subtle)]">
           {rows.map((row) => (
-            <tr key={row.name} className="hover:bg-white/[0.02]">
+            <tr key={row.name} className="hover:bg-slate-900/[0.02]">
               <td className="px-4 py-2.5">
-                <Link href={`/package/${encodeURIComponent(row.name)}`} className="font-mono text-teal-300 hover:underline">
+                <Link href={`/package/${encodeURIComponent(row.name)}`} className="font-mono text-teal-700 hover:underline">
                   {row.name}
                 </Link>
               </td>
@@ -257,8 +257,8 @@ function BlastRadiusPanel({ name }: { name: string }) {
 
   return (
     <div className="flex flex-col gap-5">
-      <div className="rounded-xl border border-orange-400/25 bg-orange-400/5 p-4 text-sm text-orange-100">
-        If <span className="font-mono text-orange-200">{name}</span> were compromised (malicious code, a
+      <div className="rounded-xl border border-orange-400/25 bg-orange-400/5 p-4 text-sm text-orange-900">
+        If <span className="font-mono text-orange-700">{name}</span> were compromised (malicious code, a
         hijacked maintainer account, a bad release), <strong>{data.affectedCount} package{data.affectedCount === 1 ? "" : "s"}</strong> would
         transitively pull that code in, representing about{" "}
         <strong>{formatCompactNumber(data.totalWeeklyDownloadsAffected)}</strong> combined weekly downloads of
@@ -289,7 +289,7 @@ function BlastRadiusPanel({ name }: { name: string }) {
                 <Link
                   key={n.name}
                   href={`/package/${encodeURIComponent(n.name)}`}
-                  className="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-card)] px-2.5 py-1.5 font-mono text-xs text-[var(--color-text-muted)] hover:border-teal-400/40 hover:text-teal-300"
+                  className="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-card)] px-2.5 py-1.5 font-mono text-xs text-[var(--color-text-muted)] hover:border-teal-400/40 hover:text-teal-700"
                 >
                   {n.name}
                 </Link>
@@ -354,7 +354,7 @@ function DependencyTreePanel({ name }: { name: string }) {
                 <Link
                   key={n.name}
                   href={`/package/${encodeURIComponent(n.name)}`}
-                  className="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-card)] px-2.5 py-1.5 font-mono text-xs text-[var(--color-text-muted)] hover:border-teal-400/40 hover:text-teal-300"
+                  className="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-card)] px-2.5 py-1.5 font-mono text-xs text-[var(--color-text-muted)] hover:border-teal-400/40 hover:text-teal-700"
                 >
                   {n.name}
                 </Link>

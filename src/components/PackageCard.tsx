@@ -10,7 +10,7 @@ export function PackageCard({ pkg }: { pkg: PackageSummary }) {
       className="group flex flex-col gap-2.5 rounded-xl border border-[var(--color-border)] bg-[var(--color-bg-card)] p-4 transition-colors hover:border-teal-400/40 hover:bg-[var(--color-bg-elevated)]"
     >
       <div className="flex items-start justify-between gap-2">
-        <span className="truncate font-mono text-[15px] font-medium text-[var(--color-text)] group-hover:text-teal-300">
+        <span className="truncate font-mono text-[15px] font-medium text-[var(--color-text)] group-hover:text-teal-700">
           {pkg.name}
         </span>
         <span className="shrink-0 text-xs text-[var(--color-text-faint)]">v{pkg.version}</span>
