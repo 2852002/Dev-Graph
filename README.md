@@ -2,6 +2,8 @@
 
 **An open-source software supply-chain risk explorer, backed by [CognoDB](https://console.cognodb.com), a managed graph database.**
 
+**Live demo: [dev-graph-beta.vercel.app](https://dev-graph-beta.vercel.app/)**
+
 SupplyLens models a package ecosystem (think npm) as a graph — packages, the maintainers behind them, the dependencies between them, and the vulnerabilities that ride along — and lets a non-technical user answer questions that matter when you're deciding whether to trust a piece of open-source code:
 
 - *"If this package were compromised, what else breaks?"* — **blast radius**
@@ -80,25 +82,23 @@ The seed data (`scripts/data/generate.ts`) generates ~200 packages with a power-
 
 ## Screenshots
 
-> Run the app locally (see [Running it](#running-it)) and drop your own screenshots into a `screenshots/` folder at the repo root, then this section will render them. Suggested shots, in this order:
-
-| View | File |
-|---|---|
-| Dashboard — stats + package search | `screenshots/01-dashboard.png` |
-| Package detail page | `screenshots/02-package-detail.png` |
-| Blast radius tab (multi-hop) | `screenshots/03-blast-radius.png` |
-| Maintainer risk / bus factor | `screenshots/04-risk.png` |
-| Circular dependencies | `screenshots/05-cycles.png` |
-| Path finder result | `screenshots/06-path-finder.png` |
-
-```markdown
+**Dashboard — stats + package search**
 ![Dashboard](screenshots/01-dashboard.png)
+
+**Package detail — dependents**
 ![Package detail](screenshots/02-package-detail.png)
+
+**Blast radius tab (multi-hop traversal)**
 ![Blast radius](screenshots/03-blast-radius.png)
+
+**Maintainer bus-factor risk**
 ![Maintainer risk](screenshots/04-risk.png)
+
+**Circular dependencies**
 ![Circular dependencies](screenshots/05-cycles.png)
+
+**Path finder result**
 ![Path finder](screenshots/06-path-finder.png)
-```
 
 ---
 
